@@ -1,0 +1,20 @@
+{
+  "name": "cudaq_logical",
+  "package": "cudaq-logical",
+  "version": "1.0.0",
+  "title": "مكتبة cudaq_logical — مكتبة cudaq للغة APL للغة APL",
+  "description": "مكتبة cudaq للغة APL. كلمات عربية للغة APL تلف حزمة cudaq.",
+  "entry": "cudaq_logical_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cudaq-logical"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cudaq_logical"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cudaq_logical"
+}
